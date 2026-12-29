@@ -1,0 +1,40 @@
+{
+  "daily": [
+    { "id": "d_win", "ev": "wins", "target": 2, "coins": 60 },
+    { "id": "d_gems", "ev": "gems", "target": 80, "coins": 50 },
+    { "id": "d_match", "ev": "matches", "target": 15, "coins": 50 },
+    { "id": "d_special", "ev": "specials", "target": 2, "coins": 70 },
+    { "id": "d_boost", "ev": "boosters", "target": 1, "coins": 40 },
+    { "id": "d_combo", "ev": "combo", "target": 3, "coins": 80, "max": true },
+    { "id": "d_star", "ev": "starsEarned", "target": 3, "coins": 60 },
+    { "id": "d_play", "ev": "plays", "target": 3, "coins": 50 }
+  ],
+  "weekly": [
+    { "id": "w_win", "ev": "wins", "target": 12, "coins": 300, "gems": 1 },
+    { "id": "w_gems", "ev": "gems", "target": 600, "coins": 250 },
+    { "id": "w_special", "ev": "specials", "target": 15, "coins": 300 },
+    { "id": "w_coins", "ev": "coinsEarned", "target": 1500, "coins": 250, "gems": 1 },
+    { "id": "w_boss", "ev": "bosses", "target": 1, "coins": 400, "gems": 2 },
+    { "id": "w_stars", "ev": "starsEarned", "target": 20, "coins": 300 },
+    { "id": "w_wheel", "ev": "wheel", "target": 3, "coins": 200 },
+    { "id": "w_boost", "ev": "boosters", "target": 5, "coins": 200 }
+  ],
+  "achievements": [
+    { "id": "a_first", "stat": "wins", "target": 1, "coins": 50 },
+    { "id": "a_wins10", "stat": "wins", "target": 10, "coins": 150 },
+    { "id": "a_wins50", "stat": "wins", "target": 50, "coins": 400, "gems": 2 },
+    { "id": "a_wins200", "stat": "wins", "target": 200, "coins": 1500, "gems": 5 },
+    { "id": "a_gems500", "stat": "gems", "target": 500, "coins": 150 },
+    { "id": "a_gems5000", "stat": "gems", "target": 5000, "coins": 800, "gems": 3 },
+    { "id": "a_spec50", "stat": "specials", "target": 50, "coins": 300 },
+    { "id": "a_combo5", "stat": "combo", "target": 5, "coins": 400, "gems": 1 },
+    { "id": "a_stars30", "stat": "stars", "target": 30, "coins": 200 },
+    { "id": "a_stars200", "stat": "stars", "target": 200, "coins": 1000, "gems": 3 },
+    { "id": "a_w1", "stat": "levels", "target": 50, "coins": 500, "gems": 2 },
+    { "id": "a_w5", "stat": "levels", "target": 250, "coins": 2000, "gems": 5 },
+    { "id": "a_boss3", "stat": "bosses", "target": 3, "coins": 600, "gems": 3 },
+    { "id": "a_rich", "stat": "coinsEarned", "target": 10000, "coins": 500 },
+    { "id": "a_wheel10", "stat": "wheel", "target": 10, "coins": 300 },
+    { "id": "a_daily7", "stat": "dailyStreakBest", "target": 7, "coins": 500, "gems": 2 }
+  ]
+}

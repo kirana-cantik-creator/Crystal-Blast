@@ -1,0 +1,18 @@
+/* responsive.css — penyesuaian untuk layar kecil, pendek, lebar/desktop, dan landscape. */
+@media (max-height:700px){
+  .home-logo{height:90px}.mascot{max-height:150px}.ti{font-size:22px}.tile{padding:6px 2px}.btn3d.huge{font-size:22px;padding:10px 14px 14px}
+  .g-mascot,.gm-img{width:50px;height:50px;flex-basis:50px}.g-moves{height:50px}.g-moves b{font-size:22px}.bbtn{max-width:48px}.win-char{height:100px}.cimg{height:90px}
+}
+@media (max-height:560px){
+  .mascot-stage{display:none}.g-hud{padding-bottom:2px}.g-bottom{padding:4px 0 6px}
+}
+@media (max-width:360px){
+  .chip{padding:2px 6px 2px 4px;font-size:11.5px}.chip .ico{width:15px;height:15px}.tb-title{font-size:16px}.tl{font-size:11px}.goal{font-size:14px;min-width:48px}.gico{width:26px;height:26px;flex-basis:26px}
+}
+@media (min-width:600px) and (min-height:640px){
+  #frame{height:min(100%,940px);max-width:480px;border-radius:28px;box-shadow:0 0 0 4px #ffc8e6,0 20px 60px rgba(0,0,0,.6)}
+  body{background:radial-gradient(circle at 50% 0,#8a3fd0,#2a0f45 70%)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}

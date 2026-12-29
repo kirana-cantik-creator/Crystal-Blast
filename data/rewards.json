@@ -1,0 +1,56 @@
+{
+  "start": { "coins": 300, "gems": 5, "boosters": { "hammer": 3, "lightning": 1, "shuffle": 3, "rocket": 2, "bomb": 1, "rainbow": 1 } },
+  "energy": { "max": 5, "regenMin": 20, "refillCoins": 100 },
+  "daily": [
+    { "coins": 50 },
+    { "coins": 80, "boosters": { "hammer": 1 } },
+    { "coins": 100, "boosters": { "shuffle": 1 } },
+    { "coins": 120, "boosters": { "rocket": 1 } },
+    { "coins": 150, "gems": 1 },
+    { "coins": 200, "boosters": { "bomb": 1, "rainbow": 1 } },
+    { "coins": 300, "gems": 3, "chest": "wood" }
+  ],
+  "wheel": {
+    "max": 3, "extraCost": 60,
+    "segments": [
+      { "coins": 50, "w": 22 }, { "boosters": { "shuffle": 1 }, "w": 14 }, { "coins": 100, "w": 18 }, { "gems": 1, "w": 10 },
+      { "boosters": { "hammer": 1 }, "w": 14 }, { "coins": 200, "w": 10 }, { "chest": "wood", "w": 8 }, { "gems": 3, "w": 4 }
+    ]
+  },
+  "chests": {
+    "wood": { "coins": [60, 160], "gems": [0, 1], "boosters": 1 },
+    "gold": { "coins": [200, 500], "gems": [1, 3], "boosters": 2 }
+  },
+  "boosters": {
+    "hammer": { "price": 150 }, "lightning": { "price": 250 }, "shuffle": { "price": 100 },
+    "rocket": { "price": 200 }, "bomb": { "price": 300 }, "rainbow": { "price": 400 }
+  },
+  "continue": { "moves": 5, "cost": 90, "costStep": 60, "max": 2 },
+  "exchange": [ { "gems": 5, "coins": 600 }, { "gems": 20, "coins": 2800 } ],
+  "packs": [
+    { "id": "starter", "gems": 3, "items": { "hammer": 2, "shuffle": 2, "rocket": 1 } },
+    { "id": "power", "gems": 8, "items": { "lightning": 3, "bomb": 2, "rainbow": 2, "hammer": 2 } }
+  ],
+  "chestPrice": { "wood": { "coins": 500 }, "gold": { "gems": 6 } },
+  "starCoins": 15,
+  "replayFactor": 0.25,
+  "characters": [
+    { "id": "pink", "cost": {} },
+    { "id": "queen", "cost": { "coins": 1500 } },
+    { "id": "rainbow", "cost": { "coins": 3500 } },
+    { "id": "golden", "cost": { "gems": 40 } },
+    { "id": "magic", "cost": {}, "reward": 150 }
+  ],
+  "pets": [
+    { "id": "rabbit", "cost": { "coins": 1200 } },
+    { "id": "cat", "cost": { "coins": 2200 } },
+    { "id": "dragon", "cost": { "gems": 30 }, "reward": 300 },
+    { "id": "unicorn", "cost": { "gems": 50 } }
+  ],
+  "themes": [
+    { "id": "pink", "cost": {} },
+    { "id": "sky", "cost": { "coins": 800 } },
+    { "id": "gold", "cost": { "coins": 1800 } },
+    { "id": "night", "cost": { "gems": 20 } }
+  ]
+}

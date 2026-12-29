@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240"><defs><linearGradient id="drgoldenlose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#ffb81f"/></linearGradient></defs>
+<ellipse cx="100" cy="228" rx="52" ry="8" fill="#000" opacity=".18"/>
+<path d="M60 160 Q100 150 140 160 L158 220 Q100 234 42 220Z" fill="url(#drgoldenlose)" stroke="#ffb81f" stroke-width="3" stroke-linejoin="round"/>
+<path d="M62 166 Q100 156 138 166" stroke="#fff3a0" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M64 156 Q100 170 136 156" stroke="#fff3a0" stroke-width="6" fill="none"/><path d="M68 168 L56 200" stroke="#ffb81f" stroke-width="16" stroke-linecap="round"/><path d="M132 168 L144 200" stroke="#ffb81f" stroke-width="16" stroke-linecap="round"/><circle cx="55" cy="206" r="9" fill="#ffd9bd" stroke="#e8a98a" stroke-width="1.5"/><circle cx="145" cy="206" r="9" fill="#ffd9bd" stroke="#e8a98a" stroke-width="1.5"/>
+<defs>
+<linearGradient id="hijgoldenlose" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9ccf"/><stop offset=".6" stop-color="#ff63b4"/><stop offset="1" stop-color="#e03490"/></linearGradient>
+<radialGradient id="skingoldenlose" cx=".45" cy=".35" r=".75"><stop offset="0" stop-color="#fff0e2"/><stop offset="1" stop-color="#ffcfae"/></radialGradient>
+<radialGradient id="irisgoldenlose" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#b86a8c"/><stop offset="1" stop-color="#5a2a46"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3a0"/><stop offset=".5" stop-color="#ffc21a"/><stop offset="1" stop-color="#b8740a"/></linearGradient>
+</defs>
+<path d="M100 16 C152 16 176 62 172 106 C170 132 154 152 138 162 L62 162 C46 152 30 132 28 106 C24 62 48 16 100 16Z" fill="url(#hijgoldenlose)" stroke="#c42a82" stroke-width="3"/>
+<path d="M44 60 C52 34 76 24 100 24" stroke="#fff" stroke-opacity=".45" stroke-width="5" fill="none" stroke-linecap="round"/>
+<ellipse cx="100" cy="102" rx="49" ry="45" fill="#e0398f" opacity=".55"/>
+<ellipse cx="100" cy="104" rx="46" ry="42" fill="url(#skingoldenlose)" stroke="#e8a98a" stroke-width="1.5"/>
+<path d="M54 96 C56 58 144 58 146 96 C134 72 66 72 54 96Z" fill="url(#hijgoldenlose)" stroke="#c42a82" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M66 48 L68 20 L84 36 L100 12 L116 36 L132 20 L134 48z" fill="url(#gold)" stroke="#9a5a00" stroke-width="3" stroke-linejoin="round"/><circle cx="100" cy="30" r="5" fill="#ff3b5c" stroke="#fff" stroke-width="1.5"/><circle cx="80" cy="40" r="3.5" fill="#4cd964"/><circle cx="120" cy="40" r="3.5" fill="#3ab0ff"/>
+<path d="M68 86 Q79 90 90 92" stroke="#8a4a5a" stroke-width="2.8" fill="none" stroke-linecap="round"/><path d="M110 92 Q121 90 132 86" stroke="#8a4a5a" stroke-width="2.8" fill="none" stroke-linecap="round"/><ellipse cx="80" cy="104" rx="10" ry="12.5" fill="#3b2230"/><ellipse cx="80" cy="107" rx="7.5" ry="8.5" fill="url(#irisgoldenlose)"/><circle cx="76.4" cy="100" r="4.2" fill="#fff"/><circle cx="83.4" cy="109" r="2" fill="#fff" opacity=".9"/><ellipse cx="120" cy="104" rx="10" ry="12.5" fill="#3b2230"/><ellipse cx="120" cy="107" rx="7.5" ry="8.5" fill="url(#irisgoldenlose)"/><circle cx="116.4" cy="100" r="4.2" fill="#fff"/><circle cx="123.4" cy="109" r="2" fill="#fff" opacity=".9"/>
+<ellipse cx="64" cy="122" rx="9" ry="5.5" fill="#ff7aa8" opacity=".55"/><ellipse cx="136" cy="122" rx="9" ry="5.5" fill="#ff7aa8" opacity=".55"/>
+<path d="M98 114 q2 3 4 0" stroke="#e29a7e" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M91 134 Q100 124 109 134" stroke="#c2185b" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M72 118 q-4 9 0 13 q4 -4 0 -13z" fill="#8fd8ff" opacity=".9"/>
+
+</svg>

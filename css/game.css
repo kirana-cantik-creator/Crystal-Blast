@@ -1,0 +1,75 @@
+/* game.css — layar permainan: HUD, papan, booster, modal menang/kalah. */
+#s-game{background-size:cover;background-position:center;background-color:#5a1d93;padding-left:8px;padding-right:8px}
+.g-top{display:flex;align-items:center;gap:8px;padding:8px 0 4px;flex:0 0 auto}
+.g-title{flex:1;display:flex;flex-direction:column;align-items:center;line-height:1.15;min-width:0;text-shadow:0 2px 0 rgba(0,0,0,.45)}
+.g-title b{font-size:18px}.g-title small{font-size:11.5px;opacity:.92;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.g-score{display:flex;flex-direction:column;align-items:flex-end;background:rgba(40,0,70,.55);border-radius:14px;padding:3px 11px;min-width:84px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.3)}
+.g-score small{font-size:10px;opacity:.85;text-transform:uppercase;letter-spacing:.05em}.g-score b{font-size:19px;color:var(--gold2);font-variant-numeric:tabular-nums}
+.g-hud{display:flex;align-items:center;gap:8px;flex:0 0 auto;padding:2px 0 6px}
+.g-mascot{position:relative;flex:0 0 62px;height:62px}
+.gm-img{width:62px;height:62px;object-fit:contain;filter:drop-shadow(0 3px 4px rgba(0,0,0,.4))}
+.bubble{position:absolute;left:54px;top:-4px;z-index:5;background:#fff;color:var(--ink);font-weight:800;font-size:12px;padding:5px 10px;border-radius:12px;white-space:nowrap;opacity:0;transform:scale(.7);transform-origin:left bottom;transition:.18s;pointer-events:none;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.bubble.on{opacity:1;transform:none}
+.g-moves{flex:0 0 64px;height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:16px;background:linear-gradient(180deg,#8fdcff,#3aa8e8);box-shadow:0 4px 0 #1f6fa8,inset 0 2px 0 rgba(255,255,255,.7);text-shadow:0 2px 0 rgba(0,0,0,.3)}
+.g-moves small{font-size:10px;font-weight:800;text-transform:uppercase}.g-moves b{font-size:26px;line-height:1}
+.g-moves.low{background:linear-gradient(180deg,#ff9a9a,#e03a3a);box-shadow:0 4px 0 #8e1a1a,inset 0 2px 0 rgba(255,255,255,.6);animation:pulse .8s infinite}
+.g-goals{flex:1;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;align-items:center;min-width:0}
+.goal{position:relative;display:flex;align-items:center;gap:4px;background:rgba(40,0,70,.55);border-radius:14px;padding:3px 9px 3px 4px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.3);font-weight:900;font-size:16px;min-width:56px}
+.goal.done{background:rgba(30,140,70,.7)}
+.gico{width:30px;height:30px;object-fit:contain;flex:0 0 30px}
+.gico.jelly{border-radius:9px;background:radial-gradient(circle at 35% 30%,#ffd0ec,#ff6fb5);box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+.gico.ice{border-radius:7px;background:linear-gradient(135deg,#e8fbff,#7fd4f7);box-shadow:inset 0 0 0 2px #fff}
+.gico.stone{border-radius:8px;background:linear-gradient(135deg,#b8b0c4,#6c6478);box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.gico.txt{display:grid;place-items:center;font-size:22px;line-height:1}
+.ck{color:#9bff9b;font-size:19px}
+.goal.boss{flex-wrap:wrap;width:100%;max-width:190px;padding:3px 8px 3px 4px}
+.gico.bossico{width:36px;height:36px;flex:0 0 36px}
+.hpbar{position:relative;flex:1;height:18px;border-radius:9px;background:rgba(0,0,0,.45);overflow:hidden;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4)}
+.hpbar i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(180deg,#ff8a8a,#d92a2a);transition:width .35s}
+.hpbar span{position:relative;display:block;text-align:center;font-size:11px;line-height:18px}
+.shield{width:24px;height:24px;filter:drop-shadow(0 0 5px #fff)}
+.sbar{position:relative;height:12px;margin:0 6px 6px;border-radius:8px;background:rgba(0,0,0,.4);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);flex:0 0 12px}
+.sbar>i{position:absolute;left:0;top:0;bottom:0;border-radius:8px;background:linear-gradient(90deg,#ff9ed0,#ffe27a);transition:width .35s}
+.sbar u{position:absolute;top:-2px;width:3px;height:16px;background:rgba(255,255,255,.75);text-decoration:none;border-radius:2px}
+.sbar .m3{right:0}
+.sbar.s2 .m2,.sbar.s3 .m3{background:var(--gold);box-shadow:0 0 6px var(--gold)}
+
+.board-wrap{position:relative;flex:1 1 auto;min-height:0;display:grid;place-items:center;overflow:hidden}
+#board{display:block;touch-action:none;border-radius:20px;max-width:100%;max-height:100%}
+.tut{position:absolute;left:50%;top:6px;transform:translateX(-50%) scale(.8);opacity:0;pointer-events:none;background:#fff;color:var(--ink);font-weight:800;font-size:13.5px;text-align:center;padding:9px 14px;border-radius:16px;max-width:92%;box-shadow:0 6px 14px rgba(0,0,0,.45),inset 0 0 0 3px var(--gold);transition:.2s;z-index:6}
+.tut.on{opacity:1;transform:translateX(-50%)}
+.modebar{position:absolute;left:6px;right:6px;bottom:4px;display:none;align-items:center;justify-content:space-between;gap:8px;background:rgba(40,0,70,.9);border-radius:16px;padding:7px 10px;font-weight:800;font-size:13.5px;z-index:6;box-shadow:inset 0 0 0 2px var(--gold)}
+.modebar.on{display:flex}
+.g-bottom{display:flex;justify-content:center;gap:6px;flex:0 0 auto;padding:8px 0 10px}
+.bbtn{position:relative;flex:1;max-width:56px;aspect-ratio:1;appearance:none;border:0;cursor:pointer;border-radius:16px;padding:6px;display:grid;place-items:center;
+  background:linear-gradient(180deg,#fff,#ffd9ee);box-shadow:0 4px 0 #a02566,0 6px 8px rgba(0,0,0,.35),inset 0 0 0 2px #fff;transition:transform .08s,box-shadow .08s}
+.bbtn:active{transform:translateY(3px);box-shadow:0 1px 0 #a02566}
+.bbtn.sel{background:linear-gradient(180deg,#fff3a8,#ffc83a);box-shadow:0 4px 0 var(--goldd),0 0 0 3px #fff,0 0 12px var(--gold)}
+.bbtn.empty .bi{opacity:.55;filter:grayscale(.5)}
+.bbtn.hint{background:linear-gradient(180deg,#e6fbff,#9fdcf5);box-shadow:0 4px 0 #1f6fa8,0 6px 8px rgba(0,0,0,.35),inset 0 0 0 2px #fff}
+.bi{width:100%;height:100%;object-fit:contain}.bi.txt{font-size:26px;display:grid;place-items:center;line-height:1}
+.cnt{position:absolute;right:-4px;top:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#e23d8e;color:#fff;font-weight:900;font-size:12px;line-height:20px;text-align:center;box-shadow:0 0 0 2px #fff}
+.empty .cnt{background:#2a8fd0}
+.cnt.free{right:50%;transform:translateX(50%);top:auto;bottom:-8px;background:#2a8fd0;font-size:9.5px;height:16px;line-height:16px;padding:0 6px}
+
+/* ---- modal intro/menang/kalah ---- */
+.wname{font-weight:900;color:var(--purple);margin-bottom:6px}
+.bossbox{display:flex;align-items:center;gap:10px;background:rgba(122,47,184,.12);border-radius:14px;padding:8px;margin:6px 0}
+.bimg{width:70px;height:70px;object-fit:contain}.bossbox>div{display:flex;flex-direction:column;font-size:13px}.bossbox small{color:#5a2a80;font-size:11.5px}
+.ig-goals{display:flex;flex-direction:column;gap:6px}
+.ig-goal{display:flex;align-items:center;gap:10px;background:rgba(122,47,184,.1);border-radius:12px;padding:5px 10px;font-weight:800}
+.ig-goal .gico{filter:none}
+.ig-row{display:flex;align-items:center;gap:4px;margin-top:8px;font-size:13.5px}
+.win-char{height:140px;object-fit:contain;animation:bob 2s infinite}
+.modal.lose .win-char{animation:none}
+.wstars{display:flex;justify-content:center;gap:6px;margin:4px 0}
+.ws{width:52px;height:52px}
+.ws.pop{animation:starpop .6s cubic-bezier(.2,1.6,.4,1) both}
+.ws.pop:nth-child(2){animation-delay:.2s}.ws.pop:nth-child(3){animation-delay:.4s}
+@keyframes starpop{from{transform:scale(0) rotate(-120deg)}to{transform:none}}
+.win-score{text-align:center;display:flex;flex-direction:column;margin:2px 0}
+.win-score small{color:#6a3a90;text-transform:uppercase;font-size:11px;letter-spacing:.06em}.win-score b{font-size:30px;color:#a02566}
+.unlock{text-align:center;font-weight:900;color:#a02566;background:linear-gradient(90deg,transparent,#fff3a8,transparent);padding:6px;margin-top:6px;animation:pulse 1.2s infinite}
+.modal.win .modal-title{background:linear-gradient(180deg,#ffe27a,#ffb300);color:#5a3500;text-shadow:none}
+.modal.lose .modal-title{background:linear-gradient(180deg,#9aa6d6,#5c6aa8)}
+.modal.win::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 20% 10%,#fff 0 2px,transparent 3px),radial-gradient(circle at 80% 20%,#ffe27a 0 2px,transparent 3px),radial-gradient(circle at 60% 70%,#ff9ed0 0 2px,transparent 3px);animation:fade 1s infinite alternate}

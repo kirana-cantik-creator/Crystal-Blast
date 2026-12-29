@@ -1,0 +1,25 @@
+{
+  "moveScale": 1.4,
+  "worlds": [
+    { "id": 1, "name": { "id": "Desa Permen Pink", "en": "Pink Candy Village" }, "sky": ["#ffd9ef", "#ff9fd2", "#c77dff"], "accent": "#ff5fb3", "deco": "candy",
+      "boss": { "name": { "id": "Ratu Permen", "en": "Candy Queen" }, "color": "#ff7ac0", "abilities": [ { "type": "ice", "every": 4, "power": 2 } ], "desc": { "id": "Membekukan permata tiap 4 langkah.", "en": "Freezes gems every 4 moves." } } },
+    { "id": 2, "name": { "id": "Hutan Kristal", "en": "Crystal Forest" }, "sky": ["#c8f7e6", "#6fd8c0", "#5a7bd8"], "accent": "#2fc9a2", "deco": "forest",
+      "boss": { "name": { "id": "Troll Kristal", "en": "Crystal Troll" }, "color": "#3fbf8f", "abilities": [ { "type": "stone", "every": 4, "power": 2, "hp": 1 } ], "desc": { "id": "Menjatuhkan batu tiap 4 langkah.", "en": "Drops rocks every 4 moves." } } },
+    { "id": 3, "name": { "id": "Kerajaan Es", "en": "Ice Kingdom" }, "sky": ["#eaf7ff", "#a5d8ff", "#7aa7ff"], "accent": "#4aa8ff", "deco": "snow",
+      "boss": { "name": { "id": "Raja Es", "en": "Ice King" }, "color": "#7fc4ff", "abilities": [ { "type": "ice", "every": 3, "power": 3 } ], "desc": { "id": "Membekukan 3 permata tiap 3 langkah.", "en": "Freezes 3 gems every 3 moves." } } },
+    { "id": 4, "name": { "id": "Lembah Cokelat", "en": "Chocolate Valley" }, "sky": ["#ffe3c7", "#e0a878", "#8a5240"], "accent": "#b5683f", "deco": "choco",
+      "boss": { "name": { "id": "Monster Cokelat", "en": "Choco Monster" }, "color": "#8a5240", "abilities": [ { "type": "stone", "every": 3, "power": 3, "hp": 1 } ], "desc": { "id": "Menyebar cokelat keras tiap 3 langkah.", "en": "Spreads hard chocolate every 3 moves." } } },
+    { "id": 5, "name": { "id": "Pulau Pelangi", "en": "Rainbow Island" }, "sky": ["#fff3b0", "#ffb3d9", "#7ad7f0"], "accent": "#ff8fcf", "deco": "rainbow",
+      "boss": { "name": { "id": "Raja Pelangi", "en": "Rainbow Lord" }, "color": "#ff9f4a", "abilities": [ { "type": "shield", "every": 3, "power": 1 } ], "desc": { "id": "Perisai warna: hanya satu warna melukai penuh.", "en": "Color shield: only one color hurts fully." } } },
+    { "id": 6, "name": { "id": "Laut Ajaib", "en": "Magic Ocean" }, "sky": ["#a8ecff", "#4aa8ff", "#3a3fb7"], "accent": "#2f86f0", "deco": "ocean",
+      "boss": { "name": { "id": "Kraken Ajaib", "en": "Magic Kraken" }, "color": "#6f5be0", "abilities": [ { "type": "scramble", "every": 4, "power": 1 }, { "type": "heal", "every": 5, "power": 4 } ], "desc": { "id": "Mengacak papan dan memulihkan diri.", "en": "Scrambles the board and heals." } } },
+    { "id": 7, "name": { "id": "Gurun Emas", "en": "Golden Desert" }, "sky": ["#fff0b8", "#ffc15a", "#e8803a"], "accent": "#f0a020", "deco": "dunes",
+      "boss": { "name": { "id": "Sphinx Emas", "en": "Golden Sphinx" }, "color": "#f2b632", "abilities": [ { "type": "stone", "every": 4, "power": 3, "hp": 2 }, { "type": "shield", "every": 4, "power": 1 } ], "desc": { "id": "Batu keras dan perisai warna.", "en": "Hard rocks and a color shield." } } },
+    { "id": 8, "name": { "id": "Kerajaan Awan", "en": "Cloud Kingdom" }, "sky": ["#dcecff", "#a9c8ff", "#e0b3ff"], "accent": "#8a8aff", "deco": "clouds",
+      "boss": { "name": { "id": "Penyihir Awan", "en": "Cloud Wizard" }, "color": "#9aa8ff", "abilities": [ { "type": "ice", "every": 3, "power": 3 }, { "type": "scramble", "every": 5, "power": 1 } ], "desc": { "id": "Membekukan dan mengacak papan.", "en": "Freezes and scrambles the board." } } },
+    { "id": 9, "name": { "id": "Gunung Naga", "en": "Dragon Mountain" }, "sky": ["#ffb9a0", "#d9577a", "#5a2a82"], "accent": "#e5484d", "deco": "mountains",
+      "boss": { "name": { "id": "Naga Gunung", "en": "Mountain Dragon" }, "color": "#e5484d", "abilities": [ { "type": "stone", "every": 3, "power": 3, "hp": 2 }, { "type": "heal", "every": 4, "power": 4 } ], "desc": { "id": "Batu berlapis dan pemulihan.", "en": "Layered rocks and healing." } } },
+    { "id": 10, "name": { "id": "Istana Kristal", "en": "Crystal Castle" }, "sky": ["#e7c6ff", "#9c6bff", "#2b1a6b"], "accent": "#a066ff", "deco": "castle",
+      "boss": { "name": { "id": "Penguasa Kristal", "en": "Crystal Overlord" }, "color": "#8f55f0", "abilities": [ { "type": "shield", "every": 3, "power": 1 }, { "type": "ice", "every": 4, "power": 3 }, { "type": "stone", "every": 5, "power": 2, "hp": 2 }, { "type": "heal", "every": 5, "power": 3 } ], "desc": { "id": "Semua kekuatan sekaligus!", "en": "All powers at once!" } } }
+  ]
+}

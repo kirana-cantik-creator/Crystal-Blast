@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs>
+<linearGradient id="gsapphire" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#a5d2ff"/><stop offset=".5" stop-color="#1f6fe8"/><stop offset="1" stop-color="#0a2a80"/></linearGradient>
+<linearGradient id="isapphire" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a5d2ff"/><stop offset="1" stop-color="#1f6fe8"/></linearGradient>
+<radialGradient id="hsapphire" cx=".3" cy=".25" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<polygon points="50,8 71,13.63 86.37,29 92,50 86.37,71 71,86.37 50,92 29,86.37 13.63,71 8,50 13.63,29 29,13.63" fill="url(#gsapphire)" stroke="#0a2a80" stroke-width="2.4" stroke-linejoin="round"/>
+<polygon points="50,8 71,13.63 58.92,28.09 48,25.16" fill="#fff" opacity="0.48"/><polygon points="71,13.63 86.37,29 66.91,36.08 58.92,28.09" fill="#fff" opacity="0.24"/><polygon points="86.37,29 92,50 69.84,47 66.91,36.08" fill="#000" opacity="0.19"/><polygon points="92,50 86.37,71 66.91,57.92 69.84,47" fill="#000" opacity="0.33"/><polygon points="86.37,71 71,86.37 58.92,65.91 66.91,57.92" fill="#000" opacity="0.4"/><polygon points="71,86.37 50,92 48,68.84 58.92,65.91" fill="#000" opacity="0.37"/><polygon points="50,92 29,86.37 37.08,65.91 48,68.84" fill="#000" opacity="0.26"/><polygon points="29,86.37 13.63,71 29.09,57.92 37.08,65.91" fill="#000" opacity="0.1"/><polygon points="13.63,71 8,50 26.16,47 29.09,57.92" fill="#fff" opacity="0.38"/><polygon points="8,50 13.63,29 29.09,36.08 26.16,47" fill="#fff" opacity="0.58"/><polygon points="13.63,29 29,13.63 37.08,28.09 29.09,36.08" fill="#fff" opacity="0.67"/><polygon points="29,13.63 50,8 48,25.16 37.08,28.09" fill="#fff" opacity="0.64"/>
+<polygon points="48,25.16 58.92,28.09 66.91,36.08 69.84,47 66.91,57.92 58.92,65.91 48,68.84 37.08,65.91 29.09,57.92 26.16,47 29.09,36.08 37.08,28.09" fill="url(#isapphire)" opacity=".85" stroke="#fff" stroke-opacity=".35" stroke-width="1"/>
+<ellipse cx="36" cy="32" rx="17" ry="9" fill="url(#hsapphire)" transform="rotate(-35 36 32)"/>
+<path d="M62 26 l2.2 5.2 5.2 2.2 -5.2 2.2 -2.2 5.2 -2.2 -5.2 -5.2 -2.2 5.2 -2.2z" fill="#fff" opacity=".9"/>
+<polygon points="50,8 71,13.63 86.37,29 92,50 86.37,71 71,86.37 50,92 29,86.37 13.63,71 8,50 13.63,29 29,13.63" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1" stroke-linejoin="round"/>
+</svg>

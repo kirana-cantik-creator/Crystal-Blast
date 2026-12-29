@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs>
+<linearGradient id="gemerald" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#a0f8bd"/><stop offset=".5" stop-color="#10b958"/><stop offset="1" stop-color="#06582b"/></linearGradient>
+<linearGradient id="iemerald" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a0f8bd"/><stop offset="1" stop-color="#10b958"/></linearGradient>
+<radialGradient id="hemerald" cx=".3" cy=".25" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<polygon points="32,7 68,7 84,22 84,78 68,93 32,93 16,78 16,22" fill="url(#gemerald)" stroke="#06582b" stroke-width="2.4" stroke-linejoin="round"/>
+<polygon points="32,7 68,7 57.36,24.64 38.64,24.64" fill="#fff" opacity="0.57"/><polygon points="68,7 84,22 65.68,32.44 57.36,24.64" fill="#fff" opacity="0.31"/><polygon points="84,22 84,78 65.68,61.56 65.68,32.44" fill="#000" opacity="0.27"/><polygon points="84,78 68,93 57.36,69.36 65.68,61.56" fill="#000" opacity="0.4"/><polygon points="68,93 32,93 38.64,69.36 57.36,69.36" fill="#000" opacity="0.33"/><polygon points="32,93 16,78 30.32,61.56 38.64,69.36" fill="#000" opacity="0.15"/><polygon points="16,78 16,22 30.32,32.44 30.32,61.56" fill="#fff" opacity="0.49"/><polygon points="16,22 32,7 38.64,24.64 30.32,32.44" fill="#fff" opacity="0.68"/>
+<polygon points="38.64,24.64 57.36,24.64 65.68,32.44 65.68,61.56 57.36,69.36 38.64,69.36 30.32,61.56 30.32,32.44" fill="url(#iemerald)" opacity=".85" stroke="#fff" stroke-opacity=".35" stroke-width="1"/>
+<ellipse cx="36" cy="32" rx="17" ry="9" fill="url(#hemerald)" transform="rotate(-35 36 32)"/>
+<path d="M62 26 l2.2 5.2 5.2 2.2 -5.2 2.2 -2.2 5.2 -2.2 -5.2 -5.2 -2.2 5.2 -2.2z" fill="#fff" opacity=".9"/>
+<polygon points="32,7 68,7 84,22 84,78 68,93 32,93 16,78 16,22" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1" stroke-linejoin="round"/>
+</svg>
