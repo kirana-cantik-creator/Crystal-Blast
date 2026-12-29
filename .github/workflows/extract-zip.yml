@@ -1,0 +1,70 @@
+name: Ekstrak ZIP ke root
+
+# Cara pakai: unggah file .zip game ke root repositori (atau jalankan manual lewat tab Actions).
+# Workflow akan mengekstrak isinya ke root, menghapus ZIP-nya, lalu commit otomatis.
+on:
+  push:
+    paths:
+      - '*.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: extract-zip
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil repositori
+        uses: actions/checkout@v4
+
+      - name: Cari ZIP
+        id: find
+        run: |
+          shopt -s nullglob
+          files=(*.zip)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "Tidak ada file .zip di root. Selesai."
+            echo "found=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "found=true" >> "$GITHUB_OUTPUT"
+            echo "zip=${files[0]}" >> "$GITHUB_OUTPUT"
+            echo "ZIP ditemukan: ${files[0]}"
+          fi
+
+      - name: Ekstrak ke root
+        if: steps.find.outputs.found == 'true'
+        env:
+          ZIP: ${{ steps.find.outputs.zip }}
+        run: |
+          rm -rf /tmp/ex && mkdir /tmp/ex
+          unzip -q "$ZIP" -d /tmp/ex
+          rm -rf /tmp/ex/__MACOSX
+          # Jika isi ZIP berada dalam satu folder pembungkus, naikkan ke root
+          n=$(ls -A /tmp/ex | wc -l)
+          if [ "$n" -eq 1 ] && [ -d "/tmp/ex/$(ls -A /tmp/ex)" ]; then
+            src="/tmp/ex/$(ls -A /tmp/ex)"
+          else
+            src=/tmp/ex
+          fi
+          test -f "$src/index.html" || { echo "::error::index.html tidak ditemukan di dalam ZIP"; exit 1; }
+          cp -a "$src"/. .
+          rm -f -- "$ZIP"
+          ls -la
+
+      - name: Commit hasil ekstrak
+        if: steps.find.outputs.found == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan."
+          else
+            git commit -m "Ekstrak ${{ steps.find.outputs.zip }} ke root"
+            git push
+          fi
